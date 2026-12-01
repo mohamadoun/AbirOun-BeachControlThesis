@@ -162,13 +162,12 @@ pip install streamlit pandas numpy plotly scikit-learn openpyxl
 
 ## 8. Dataset Requirements
 
-The application requires the following Excel dataset:
 
-`cleaned_beach_water_quality_data.xlsx`
+The application uses the Excel dataset `cleaned_beach_water_quality_data.xlsx`, which is included in this repository.
 
-The dataset must be placed in the same directory as the Python application.
+The dataset contains the environmental and water-quality observations required for model training, evaluation, and prediction.
 
-The dataset should contain the environmental variables, monitoring site information, date, and swimmability classification required by the model.
+The dataset should be placed in the same directory as `app.py` when running the application.
 
 ## 9. How to Run the Application
 
@@ -179,7 +178,7 @@ Download the repository as a ZIP file from GitHub and extract it to your compute
 Alternatively, clone the repository using:
 
 ```bash
-git clone (https://github.com/mohamadoun/AbirOun-BeachControlThesis.git)
+git clone https://github.com/mohamadoun/AbirOun-BeachControlThesis.git
 ```
 
 ### Step 2: Install the dependencies
@@ -211,8 +210,7 @@ The application will open in a web browser, allowing users to interact with the 
 The repository is organized as follows:
 
 ```text
-beach-swimmability-forecasting/
-│
+AbirOun-BeachControlThesis/
 ├── app.py
 ├── README.md
 ├── requirements.txt
