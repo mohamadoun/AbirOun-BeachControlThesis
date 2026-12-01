@@ -170,8 +170,6 @@ The dataset must be placed in the same directory as the Python application.
 
 The dataset should contain the environmental variables, monitoring site information, date, and swimmability classification required by the model.
 
-The dataset is not included in this repository unless explicitly provided.
-
 ## 9. How to Run the Application
 
 ### Step 1: Download the repository
